@@ -3,7 +3,7 @@ import java.io.IOException;
 
 public class Checked 
 {
-    public static void main(String[] args) throws IOException
+    /*public static void main(String[] args) throws InterruptedException
     {
         //FileWriter writer = new FileWriter("D:/data.txt");
         
@@ -17,5 +17,6 @@ public class Checked
             System.out.println(e);
         }
         
-    }
+        Thread.sleep(2000);
+    }*/
 }
